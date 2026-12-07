@@ -121,9 +121,16 @@ el entorno de desarrollo utiliza Windows.
 - Estilos específicos por plataforma.
 - Reutilización de código entre aplicaciones web y móvil.
 
+
 ## Plantilla original
 
-https://github.com/NativeScript/template-drawer-navigation-ng
+El proyecto está basado en la plantilla oficial de NativeScript
+con Angular y navegación mediante Side Drawer:
+
+- Plantilla: @nativescript/template-drawer-navigation-ng
+- Repositorio oficial: https://github.com/NativeScript/nativescript-app-templates
+- Paquete oficial: https://www.npmjs.com/package/@nativescript/template-drawer-navigation-ng
+
 
 ## Finalidad
 
