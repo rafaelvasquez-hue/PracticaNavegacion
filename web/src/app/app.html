@@ -1,0 +1,28 @@
+
+<header class="encabezado">
+    <h1>{{ titulo }}</h1>
+    <p>Proyecto NativeScript + Angular</p>
+</header>
+
+<main class="contenedor">
+
+    <p class="plataforma">{{ plataforma }}</p>
+
+    <h2>Cursos disponibles</h2>
+
+    <div class="catalogo">
+
+        @for (curso of cursos; track curso) {
+            <article class="curso">
+                <h3>{{ curso }}</h3>
+                <p>Curso de programación</p>
+            </article>
+        }
+
+    </div>
+
+</main>
+
+<footer>
+    Proyecto de evaluación - Módulo 1
+</footer>

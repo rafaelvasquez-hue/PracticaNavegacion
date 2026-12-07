@@ -1,0 +1,63 @@
+
+<ActionBar title="Navegación">
+
+    <NavigationButton visibility="collapsed">
+    </NavigationButton>
+
+    <ActionItem
+        text="Menú"
+        android.position="actionBar"
+        (tap)="onDrawerButtonTap()">
+    </ActionItem>
+
+</ActionBar>
+
+<ScrollView>
+
+    <StackLayout class="p-20">
+
+        <Image
+            src="res://icono_cursos"
+            width="100"
+            height="100"
+            stretch="aspectFit"
+            horizontalAlignment="center"
+            marginBottom="15">
+        </Image>
+
+
+        <Label
+            text="Catálogo de cursos"
+            class="titulo">
+        </Label>
+
+        <Label
+            *ngIf="mensajeAndroid"
+            [text]="mensajeAndroid"
+            class="indicador-plataforma">
+        </Label>
+
+
+        <Label
+            text="Cursos disponibles"
+            class="h2 text-center">
+        </Label>
+
+        <StackLayout *ngFor="let curso of cursos">
+
+            <Label
+                [text]="curso"
+                class="curso">
+            </Label>
+
+        </StackLayout>
+
+        <Button
+            text="Ir al detalle"
+            class="boton-detalle"
+            (tap)="irDetalle()">
+        </Button>
+
+    </StackLayout>
+
+</ScrollView>

@@ -1,0 +1,30 @@
+
+/* Estilos exclusivos para iOS */
+
+.titulo {
+    font-size: 24;
+    font-weight: bold;
+    text-align: center;
+    color: #0D47A1;
+    margin-bottom: 15;
+}
+
+.curso {
+    font-size: 18;
+    background-color: #E3F2FD;
+    color: #1565C0;
+    padding: 15;
+    margin: 5;
+    border-width: 1;
+    border-color: #90CAF9;
+    border-radius: 15;
+}
+
+.boton-detalle {
+    background-color: #007AFF;
+    color: white;
+    font-size: 16;
+    margin-top: 20;
+    padding: 12;
+    border-radius: 20;
+}

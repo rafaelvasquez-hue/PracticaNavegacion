@@ -1,0 +1,53 @@
+
+:host {
+    display: block;
+    font-family: Arial, sans-serif;
+    color: #333333;
+    background-color: #f5f8f5;
+    min-height: 100vh;
+}
+
+.encabezado {
+    background-color: #1B5E20;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.contenedor {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+}
+
+.plataforma {
+    background-color: #C8E6C9;
+    color: #1B5E20;
+    padding: 12px;
+    text-align: center;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.curso {
+    background-color: #E8F5E9;
+    border: 1px solid #81C784;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.curso h3 {
+    color: #2E7D32;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #555555;
+}
